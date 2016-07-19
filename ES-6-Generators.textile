@@ -34,9 +34,10 @@ Welcome to the world of Function Generators.
 Syntax (or sugar):
 
 The syntax is very simple. All it takes to create a generator function is an asterisk(*) symbol.
-
-`var add = function* (a, b){`
-    `}`
+<pre><code>
+var add = function* (a, b){
+}
+</code></pre>
 The above line makes the normal add function a generator function.
 
 When you want to instruct the function to pause at a certain point, you can do so by using the yield keyword.
@@ -46,8 +47,17 @@ I will try to explain the syntax using an example.
 Example:
 
 Case:
-
-var compute = function (a,b) { var x = a-10; var y = b+10; return x+y; } var callCompute = function() { compute(7,-3) //returns 4 } callCompute();
+<pre><code>
+var compute = function (a,b) { 
+var x = a-10; 
+var y = b+10; 
+return x+y; 
+}; 
+var callCompute = function() { 
+compute(7,-3) //returns 4 
+};
+callCompute();
+</code></pre>
 
 The callCompute function calls the compute function with some parameters. The compute function, takes two parameters. Negates 10 from the first parameter. Adds 10 to the second parameter. Finds the sum of the two and returns it.
 
