@@ -41,3 +41,15 @@ Here, "that" variable's meaning is not going to change like "this". Hence the ou
 </code></pre>
 
 
+However, a better way to assign the scope reassignment is to use the ES-6 Arrow functions (explained previously).
+The advantage of arrow functions is that, they don't have a scope of their own. Hence an arrow function's scope will be that of its enclosing function. 
+
+<pre><code>
+var fn = function() {    
+this.a = 5; 
+setTimeout( ()=>{        
+    console.log('value of a = ' + this.a );    },0); 
+}();
+</code></pre>
+
+In this case, the "this" keyword, inside the callback function has the same scope as the "this" keyword outside the callback function.
