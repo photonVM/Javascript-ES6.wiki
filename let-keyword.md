@@ -1,5 +1,3 @@
-                                                # let keyword
-
 In ES-5 there was only one keyword to declare a variable. The _var_ keyword.
 The variables declared using the _var_ keyword have function scope. That is, if a variable is declared with in a function, another variable with same name is declared inside a block, the variable declared inside the block overrides the function variable.
 
