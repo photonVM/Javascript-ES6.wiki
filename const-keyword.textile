@@ -1,4 +1,4 @@
- **const keyword**:
+                                                  **const keyword**
 
 "const" keyword in ES6 is used to declare immutable variables. This is not something new to ES6. It was completely possible to declare immutable variables in ES5. But it had to be done in a really verbose manner by using the __object.defineProperty__ keyword and setting the __writable__ property to null as follows:
 
