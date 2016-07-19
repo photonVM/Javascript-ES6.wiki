@@ -35,7 +35,7 @@ Syntax (or sugar):
 
 The syntax is very simple. All it takes to create a generator function is an asterisk(*) symbol.
 <pre><code>
-var add = function* (a, b){}
+var add = function* (a,b){}
 </code></pre>
 The above line makes the normal add function a generator function.
 
