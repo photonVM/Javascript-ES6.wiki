@@ -71,9 +71,17 @@ This is where generators come in handy.
 
 Let us do the following steps:
 
-1) Let us convert our compute function to a generator function. As discussed earlier, it is as simple as adding a *. 2) Pause when 10 is negated and added to a and b. This as discussed earlier, is easy as well. It is just a matter of adding the yield keyword.
+1) Let us convert our compute function to a generator function. As discussed earlier, it is as simple as adding a *. 
+2) Pause when 10 is negated and added to a and b. This as discussed earlier, is easy as well. It is just a matter of adding the yield keyword.
 
-var compute = function* (a,b) { var x = yield a-10; var y = yield b+10; return x+y; } 3) Now let us modify the callCompute function (I will explain what is happening here in a minute. Please bear with me). var callCompute = function () { var gen = compute(7, -3); var a1 = gen.next().value; if (a1 < -5 || a1 > 10) { a1 = 0; } var b1 = gen.next(a1).value; console.log(b1) if (b1 < -5 || b1 > 10) { b1 = 0; } var c1 = gen.next(b1); console.log(c1); }
+<pre><code>
+var compute = function* (a,b) { 
+var x = yield a-10; 
+var y = yield b+10; 
+return x+y; 
+} 
+</code></pre>
+3) Now let us modify the callCompute function (I will explain what is happening here in a minute. Please bear with me). var callCompute = function () { var gen = compute(7, -3); var a1 = gen.next().value; if (a1 < -5 || a1 > 10) { a1 = 0; } var b1 = gen.next(a1).value; console.log(b1) if (b1 < -5 || b1 > 10) { b1 = 0; } var c1 = gen.next(b1); console.log(c1); }
 
 Let us yield(pause :D) a bit and look at what is happening.
 
