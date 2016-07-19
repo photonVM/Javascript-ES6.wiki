@@ -1,0 +1,42 @@
+                                                # let keyword
+
+In ES-5 there was only one keyword to declare a variable. The _var_ keyword.
+The variables declared using the _var_ keyword have function scope. That is, if a variable is declared with in a function, another variable with same name is declared inside a block, the variable declared inside the block overrides the function variable.
+
+For example in the following code:
+
+<pre><code><pre><code>
+var scope = function() {    
+var int = 10;    
+if(int < 11){        
+var int = 11;        
+console.log(`int value from inside ${int}`);   
+ }   
+ console.log(`int value from outside ${int}`);
+}();
+</code></pre></code></pre>
+
+Two variables with the same name <pre><code><pre><code>int</code></pre></code></pre> are declared with in the <pre><code><pre><code>scope</code></pre></code></pre> function. One is declared at the function level, and another is declared inside the <pre><code><pre><code>if</code></pre></code></pre> block. In languages like Java, we will expect both these variables to operate in different scopes. However, all variables declared with the <pre><code><pre><code>var</code></pre></code></pre> keyword, have function scope. Which means, the second <pre><code><pre><code>int</code></pre></code></pre> will override the first <pre><code><pre><code>int</code></pre></code></pre>. Hence the output of this program will be as follows:
+
+<pre><code><pre><code>
+int value from inside 11
+int value from outside 11
+</code></pre></code></pre>
+
+The only way to bring in block scope in javascript was to create a new scope with in the block by creating an self invoking function as follows:
+
+<pre><code><pre><code>
+var scope = function() {    
+var int = 10;    
+if(int < 11){   
+    (function xx(){     
+    var int = 11;        
+    console.log(`int value from inside ${int}`);
+    })();  
+ }   
+console.log(`int value from outside ${int}`);
+}();
+</code></pre></code></pre>
+In this case, since <pre><code><pre><code> int value from inside </code></pre></code></pre> is executed from within another function, it gets a different scope and it does not affect or get affected by the <pre><code><pre><code>
+int</code></pre></code></pre> variable outside the block.
+
