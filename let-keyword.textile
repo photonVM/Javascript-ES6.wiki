@@ -37,6 +37,25 @@ if(int < 11){
 console.log(`int value from outside ${int}`);
 }();
 </code></pre></code></pre>
-In this case, since <pre><code><pre><code> int value from inside </code></pre></code></pre> is executed from within another function, it gets a different scope and it does not affect or get affected by the <pre><code><pre><code>
-int</code></pre></code></pre> variable outside the block.
+In this case, since <pre><code><pre><code> int value from inside </code></pre></code></pre> is executed from within another function, it gets a different scope and it does not affect or get affected by the 
+<pre><code><pre><code>int</code></pre></code></pre> variable outside the block.
+
+However, this is very verbose. In order to make it easier to declare block scopes, in ES-6 the <pre><code><pre><code>
+let </code></pre></code></pre> keyword is introduced.
+
+ES-6 example:
+
+<pre><code>
+var scope = function() {    
+var int = 10;    
+if(int < 11){        
+let int = 11;        
+console.log(`int value from inside ${int}`);    
+}    
+console.log(`int value from outside ${int}`);
+}();
+</code></pre>
+
+Since the <pre><code>int</code></pre> variable inside the block is declared using <pre><code>
+let</code></pre> keyword, the variable outside does not affect the variable inside.
 
