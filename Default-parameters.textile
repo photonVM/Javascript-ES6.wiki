@@ -52,7 +52,7 @@ A function can have its parameter's default value as the return value of this fu
 var ff = function(a = fn()){
  console.log(a);
 }
-<pre><code>
+</code></pre>
 
 Each time function **ff** is called, it invokes function **fn** and gets the return value and assigns it to "a".
 
