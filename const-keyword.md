@@ -8,7 +8,7 @@ writable: false,
 value:'I am immutable by ES5'});
 </code></pre></code></pre>
 
-However in ES-5 immutable variables can be defined in a simple manner as follows:
+However in ES-6 immutable variables can be defined in a simple manner as follows:
 
 <pre><code><pre><code>
 const immutable6 = 'I am immutable by ES6'; 
