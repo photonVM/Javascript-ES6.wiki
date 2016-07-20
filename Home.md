@@ -6,11 +6,13 @@ Through this document, I have tried to explain the various features of Javascrip
 * [Lexical This](https://github.com/photonVM/Javascript-ES6/wiki/Lexical-This)
 * [Generators](https://github.com/photonVM/Javascript-ES6/wiki/ES-6-Generators)
 * [Default parameters](https://github.com/photonVM/Javascript-ES6/wiki/Default-parameters)
-* REST parameters and Spread parameters (coming soon)
-* ES-6 classes and Inheritance (coming soon)
-* Destructuring (coming soon)
-* Map (coming soon)
-* Weak Map (coming soon)
-* Set (coming soon)
-* Weak Set (coming soon)
-* Proxies (coming soon)
+
+Coming soon:
+* REST parameters and Spread parameters 
+* ES-6 classes and Inheritance
+* Destructuring 
+* Map 
+* Weak Map 
+* Set 
+* Weak Set 
+* Proxies 
