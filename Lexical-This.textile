@@ -1,4 +1,4 @@
-The basis of most of the scoping issues/confusions/bugs in Javascript is its difficult to comprehend working of scope. For someone who comes from a language like Java, scope works very differently. In Javascript, every function has its own scope. So, when a function is executed within another function, the "this" keyword outside the child function has a different meaning vs the "this" keyword inside the child function.
+The root cause for most of the scoping issues/confusions/bugs in Javascript is its difficult to comprehend working of scope. For someone who comes from a language like Java, scope works very differently. In Javascript, every function has its own scope. So, when a function is executed within another function, the "this" keyword outside the child function has a different meaning vs the "this" keyword inside the child function.
 
 Consider the following example:
 <pre><code>
