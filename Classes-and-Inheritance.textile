@@ -1,7 +1,5 @@
 ES-6 has introduced a "class" keyword and "extends" keyword which are similar looking to classes in Java. In reality these are nothing but a syntactic sugar over prototypical inheritance in ES-5.
 
-Class:
-
 In ES-5 classes were depicted as follows:
 
 <pre><code>
@@ -105,4 +103,6 @@ console.log(Person.staticMethod());
         * Add a static getter. Ex: StaticName2
 * Static Methods: Static methods can be added by prefixing the static keyword.
  Ex:staticMethod
-* Computed Methods: Computed methods are nothing but methods whose names are not decided during compile time but are decided only during execution time. These are represented like accessing/adding computed variable names to an object in javascript. The literal names are represented within square brackets. Example: computedMethod 
+* Computed Methods: Computed methods are nothing but methods whose names are not decided during compile time but are decided only during execution time. These are represented like accessing/adding computed variable names to an object in javascript. The literal names are represented within square brackets. Example: computedMethod
+
+In reality, everything else is similar to ES-5 prototypical objects. As mentioned earlier, "class" is just a syntactic sugar. 
