@@ -1,5 +1,7 @@
 ES-6 has introduced a "class" keyword and "extends" keyword which are similar looking to classes in Java. In reality these are nothing but a syntactic sugar over prototypical inheritance in ES-5.
 
+Classes:
+
 In ES-5 classes were depicted as follows:
 
 <pre><code>
@@ -149,3 +151,6 @@ this.name = name;
 }
 </code></pre>
 
+Inheritance:
+
+Inheritance in Javascript is achieved using the extends keyword. It is similar to inheritance in java. But internally it links the object to the prototype chain.
