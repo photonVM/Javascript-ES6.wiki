@@ -142,7 +142,6 @@ In this case,though the function is created and the class in instantiated before
 <pre><code>
 const fn = ()=>{let c1= new Class1('test');}
 fn();
-
 const Class1= class {
 constructor(name){
 this.name = name;
