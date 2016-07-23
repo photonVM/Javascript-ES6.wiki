@@ -1,0 +1,29 @@
+ES-6 has introduced a "class" keyword and "extends" keyword which are similar looking to classes in Java. In reality these are nothing but a syntactic sugar over prototypical inheritance in ES-5.
+
+Class:
+
+In ES-5 classes were depicted as follows:
+
+<pre><code>
+var PersonEs5 = function(firstName, lastName){    
+    this.firstName = firstName;    
+    this.lastName =lastName;
+}
+PersonEs5.prototype.fullName = function () {    
+    return this.firstName.concat(this.lastName);
+}
+var p1 = new PersonEs5('first','last');
+console.log(p1.fullName());
+</code></pre>
+
+With ES-6 the same class can be written as follows:
+<pre><code>
+class Person{    
+constructor(firstName,lastName){        
+this.firstName = firstName;        
+this.lastName = lastName;    
+} 
+}
+</code></pre>
+
+Classes are nothing but functions under the cover. If this is 
