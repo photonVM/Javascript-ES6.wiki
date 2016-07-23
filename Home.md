@@ -7,7 +7,7 @@ Through this document, I have tried to explain the various features of Javascrip
 * [Generators](https://github.com/photonVM/Javascript-ES6/wiki/ES-6-Generators)
 * [Default parameters](https://github.com/photonVM/Javascript-ES6/wiki/Default-parameters)
 * [REST parameters and Spread operators](https://github.com/photonVM/Javascript-ES6/wiki/REST-parameters-and-spread-operator)
-* [ES6 Classes and Inheritance](https://github.com/photonVM/Javascript-ES6/wiki/Classes)
+* [ES6 Classes and Inheritance](https://github.com/photonVM/Javascript-ES6/wiki/Classes-and-Inheritance)
 
 Coming soon:
 * Destructuring 
