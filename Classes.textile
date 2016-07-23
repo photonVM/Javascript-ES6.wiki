@@ -106,3 +106,47 @@ console.log(Person.staticMethod());
 * Computed Methods: Computed methods are nothing but methods whose names are not decided during compile time but are decided only during execution time. These are represented like accessing/adding computed variable names to an object in javascript. The literal names are represented within square brackets. Example: computedMethod
 
 In reality, everything else is similar to ES-5 prototypical objects. As mentioned earlier, "class" is just a syntactic sugar. 
+
+Gotchas:
+* Classes are non-hoisted unlike functions. Hence unlike functions they cannot be used before declaration.
+<pre><code>
+fn1();
+const fn1= ()=>{console.log('random');}
+</code></pre>
+
+While the above is perfectly valid in function, in the case of classes you will get an error saying "class" is not defined.
+<pre><code>
+let c1= new Class1('test');
+const Class1= class {
+constructor(name){
+this.name = name;
+}
+}
+</code></pre>
+
+The above code will throw an error since, the class is instantiated before creation.
+* However, the following will not result in an error:
+<pre><code>
+const fn = ()=>{let c1= new Class1('test');}
+const Class1= class {
+constructor(name){
+this.name = name;
+}
+}
+fn();
+</code></pre>
+
+In this case,though the function is created and the class in instantiated before class creation, the function is executed only after class creation and hence, this will not throw an error.
+
+* If the function is called before class creation, that will result in an error.:
+<pre><code>
+const fn = ()=>{let c1= new Class1('test');}
+fn();
+
+const Class1= class {
+constructor(name){
+this.name = name;
+}
+}
+</code></pre>
+
