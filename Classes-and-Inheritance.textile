@@ -154,3 +154,5 @@ this.name = name;
 Inheritance:
 
 Inheritance in Javascript is achieved using the extends keyword. It is similar to inheritance in java. But internally it links the object to the prototype chain.
+
+Example: https://github.com/photonVM/Javascript-ES6/blob/master/inheritance.js
